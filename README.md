@@ -29,7 +29,8 @@ I don't just study IT. I build it, break it, troubleshoot it and document it. Ev
 
 - CompTIA Security+ Certification
 - AWS Cloud Practitioner Certification or AZ-900
-- Landing an IT Support or Cloud Administrator role
+- Landing an IT Support or Help Desk role
+- Continuously growing and expanding my knowledge across the cloud and technology field
 - Expanding this portfolio with more real world IT and cloud infrastructure projects
 
 <h2>🤝 Connect with me:</h2>
