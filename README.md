@@ -18,7 +18,7 @@
 
 <b>Network Security & Protocols</b>
 
-- DNS: Understanding and Building Intuition (Coming Soon)
+- [DNS: Understanding and Building Intuition](https://github.com/JavonEggert-900/DNS-Understanding-and-Building-Intuition)
 - Network File Shares and Permissions (Coming Soon)
 
 <h2>⚡ What I'm About:</h2>
