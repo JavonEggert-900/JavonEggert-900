@@ -14,7 +14,7 @@
 
 <b>Active Directory & Identity Management</b>
 
-- Active Directory: Deployment and Configuration within Azure VMs (Coming Soon)
+- [Active Directory: Deployment and Configuration within Azure VMs](https://github.com/JavonEggert-900/Active-Directory-Deployment-and-Configuration-within-Azure-VMs)
 
 <b>Network Security & Protocols</b>
 
