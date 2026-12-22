@@ -55,8 +55,8 @@ Active Directory, Group Policy, Windows Server, Linux, TCP/IP, DNS, VPN, Wiresha
 <h2>📈 Currently Working Toward:</h2>
 
 - A data center technician or IT support role
-- CompTIA A+ certification
-- AWS Cloud Practitioner or AZ-900
+- CompTIA relevant certifications 
+- AWS Cloud Practitioner
 - Expanding this portfolio with more IT and cloud infrastructure projects
 
 <h2>🤝 Connect with me:</h2>
