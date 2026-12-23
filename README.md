@@ -1,6 +1,6 @@
 <h1>Hi, I'm Javon Eggert 👨🏽‍💻</h1>
 
-IT support and infrastructure | Data center and IT support technician | Building AWS cloud skills
+IT support and infrastructure | Data center and IT support technician | Building AWS cloud skills<br>
 Reynoldsburg, OH | [LinkedIn](https://www.linkedin.com/in/javon-eggert-1ba15b234/)
 
 <h2>⚡ What I'm About:</h2>
