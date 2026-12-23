@@ -55,7 +55,7 @@ Active Directory, Group Policy, Windows Server, Linux, TCP/IP, DNS, VPN, Wiresha
 <h2>📈 Currently Working Toward:</h2>
 
 - A data center technician or IT support role
-- CompTIA relevant certifications 
+- CompTIA relevant certifications
 - AWS Cloud Practitioner
 - Expanding this portfolio with more IT and cloud infrastructure projects
 
@@ -63,6 +63,9 @@ Active Directory, Group Policy, Windows Server, Linux, TCP/IP, DNS, VPN, Wiresha
 
 [<img align="left" alt="Javon | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 [<img align="left" alt="Javon | Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][gmail]
+
+[linkedin]: https://linkedin.com/in/javon-eggert-1ba15b234
+[gmail]: mailto:jeggert9000@gmail.com
 
 [linkedin]: https://linkedin.com/in/javon-eggert-1ba15b234
 [gmail]: mailto:jeggert9000@gmail.com
